@@ -1,0 +1,26 @@
+package com.example.loanvip.presentation.theme
+
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+object PaddingApp {
+    val p4 = 4.dp
+    val p8 = 8.dp
+    val p12 = 12.dp
+    val p16 = 16.dp
+    val p24 = 24.dp
+}
+
+object MarginApp {
+    val m4 = 4.dp
+    val m8 = 8.dp
+    val m12 = 12.dp
+    val m16 = 16.dp
+    val m24 = 24.dp
+}
+
+object FontSize {
+    val f12 = 12.sp
+    val f16 = 16.sp
+    val f20 = 20.sp
+}
