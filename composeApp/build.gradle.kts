@@ -63,6 +63,7 @@ android {
     namespace = "com.example.loanvip"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
+    // set this line so system know where is the resource file:
     sourceSets["main"].resources.srcDirs("src/commonMain/resources")
 //    compose.resources {
 //        publicResClass = true

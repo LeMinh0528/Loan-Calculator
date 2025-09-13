@@ -24,3 +24,19 @@ object FontSize {
     val f16 = 16.sp
     val f20 = 20.sp
 }
+
+object RadiusSize {
+    val r1 = 1.dp
+    val r8 = 8.dp
+    val r12 = 12.dp
+    val r16 = 16.dp
+}
+
+object SizeApp{
+    val s1 = 1.dp
+    val s4 = 4.dp
+    val s12 = 12.dp
+    val s16 = 16.dp
+    val s24 = 24.dp
+    val s48 = 48.dp
+}

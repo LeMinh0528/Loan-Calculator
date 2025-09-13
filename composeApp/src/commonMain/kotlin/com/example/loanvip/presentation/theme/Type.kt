@@ -82,6 +82,16 @@ fun latoTypography(): Typography {
             fontSize = 18.sp,
             fontFamily = lato
         ),
+        titleMedium = TextStyle(
+            fontWeight = FontWeight.Medium,
+            fontSize = 16.sp,
+            fontFamily = lato
+        ),
+        titleSmall = TextStyle(
+            fontWeight = FontWeight.Normal,
+            fontSize = 14.sp,
+            fontFamily = lato
+        ),
         bodyLarge = TextStyle(
             fontWeight = FontWeight.Normal,
             fontSize = 16.sp,

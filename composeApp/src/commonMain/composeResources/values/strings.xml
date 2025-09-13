@@ -6,4 +6,18 @@
     <string name="yes">Yes</string>
     <string name="no">No</string>
     <string name="hello_loan_vip">Hello LoanVip!</string>
+    <string name="loan_calculation">Loan Calculation</string>
+    <string name="principal_amount">Principal Amount</string>
+    <string name="loan_term_years">Loan Term (Years)</string>
+    <string name="loan_term_months">Loan Term (Months)</string>
+    <string name="interest_rate">Interest Rate</string>
+    <string name="advanced_settings">Advanced Settings</string>
+    <string name="early_repayment_settings">Early Repayment and Other Settings</string>
+    <string name="calculation">Calculation</string>
+    <string name="monthly_payment">Monthly Payment</string>
+    <string name="total_paid">Total Paid</string>
+    <string name="total_interest">Total Interest</string>
+    <string name="loan_term">Loan Term</string>
+    <string name="payment_schedule">Payment Schedule</string>
+    <string name="save">Save</string>
 </resources>
