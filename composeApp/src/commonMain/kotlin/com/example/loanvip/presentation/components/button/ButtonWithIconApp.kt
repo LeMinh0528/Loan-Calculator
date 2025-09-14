@@ -3,6 +3,7 @@ package com.example.loanvip.presentation.components.button
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
@@ -13,10 +14,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.painter.Painter
-import com.example.loanvip.presentation.theme.Colors
+import com.example.loanvip.presentation.theme.ColorsApp
 import com.example.loanvip.presentation.theme.PaddingApp
 import com.example.loanvip.presentation.theme.RadiusSize
+import com.example.loanvip.presentation.theme.SizeApp
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.painterResource
@@ -28,7 +29,7 @@ fun ButtonWithIconApp(
     icon: DrawableResource,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    backgroundColor: Color = Colors.White,
+    backgroundColor: Color = ColorsApp.White,
     contentColor: Color = Color.White,
 ) {
     Button(
@@ -47,6 +48,7 @@ fun ButtonWithIconApp(
             Icon(
                 painter = painterResource(icon),
                 contentDescription = null,
+                modifier = Modifier.size(SizeApp.s16),
                 tint = contentColor
             )
             Spacer(modifier = Modifier.width(PaddingApp.p4))

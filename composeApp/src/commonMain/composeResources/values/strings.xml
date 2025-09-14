@@ -19,5 +19,11 @@
     <string name="total_interest">Total Interest</string>
     <string name="loan_term">Loan Term</string>
     <string name="payment_schedule">Payment Schedule</string>
+    <string name="payment_type">Payment Type</string>
+    <string name="annuity">Annuity</string>
+    <string name="differentiated">Differentiated</string>
+    <string name="monthly_payments_depend_on">Monthly payments depend on the loan repayment scheme. There are annuity and differentiated payments:</string>
+    <string name="annuity_an_annuity_is_a"><b>Annuity</b> — An annuity is a series of payments made at equal intervals.</string>
+    <string name="differentiated_repayment"><b>Differentiated</b> - repayment of principal in equal portions in which case monthly payments consist of equal principal amounts and varying interest.</string>
     <string name="save">Save</string>
 </resources>

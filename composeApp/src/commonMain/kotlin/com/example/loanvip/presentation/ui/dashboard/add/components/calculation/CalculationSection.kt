@@ -1,4 +1,4 @@
-package com.example.loanvip.presentation.ui.dashboard.components.calculation
+package com.example.loanvip.presentation.ui.dashboard.add.components.calculation
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -17,14 +17,13 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import com.example.loanvip.domain.modals.loan.MonthlyPayment
-import com.example.loanvip.presentation.theme.Colors
+import com.example.loanvip.presentation.theme.ColorsApp
 import com.example.loanvip.presentation.theme.PaddingApp
 import com.example.loanvip.presentation.theme.RadiusSize
 import com.example.loanvip.presentation.theme.SizeApp
 import kotlinx.datetime.LocalDate
 import loanvip.composeapp.generated.resources.Res
 import loanvip.composeapp.generated.resources.calculation
-import loanvip.composeapp.generated.resources.ic_close
 import loanvip.composeapp.generated.resources.ic_info
 import loanvip.composeapp.generated.resources.loan_term
 import loanvip.composeapp.generated.resources.monthly_payment
@@ -41,11 +40,11 @@ fun CalculationSection(monthlyPayment: MonthlyPayment) {
         modifier = Modifier.fillMaxWidth()
             .background(
                 shape = RoundedCornerShape(RadiusSize.r12),
-                color = Colors.White
+                color = ColorsApp.White
             )
             .border(
                 width = SizeApp.s1,
-                color = Colors.Blue200,
+                color = ColorsApp.Blue200,
                 shape = RoundedCornerShape(RadiusSize.r12)
             )
     ) {
@@ -85,10 +84,10 @@ fun CalculationSection(monthlyPayment: MonthlyPayment) {
                 Icon(
                     painter = painterResource(Res.drawable.ic_info),
                     contentDescription = "Close",
-                    tint = Colors.Blue
+                    tint = ColorsApp.Blue
                 )
                 Spacer(modifier = Modifier.width(PaddingApp.p8))
-                Text(stringResource(Res.string.payment_schedule), color = Colors.Blue)
+                Text(stringResource(Res.string.payment_schedule), color = ColorsApp.Blue)
             }
 
         }

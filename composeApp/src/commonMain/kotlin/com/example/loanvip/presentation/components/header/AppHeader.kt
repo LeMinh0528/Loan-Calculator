@@ -14,7 +14,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.example.loanvip.presentation.theme.Colors
+import com.example.loanvip.presentation.theme.ColorsApp
 import loanvip.composeapp.generated.resources.Res
 import loanvip.composeapp.generated.resources.ic_close
 import org.jetbrains.compose.resources.painterResource
@@ -55,7 +55,7 @@ fun AppHeader(
         HorizontalDivider(
             Modifier.fillMaxWidth(),
             1.dp,
-            Colors.AccentColor
+            ColorsApp.AccentColor
         )
     }
 }

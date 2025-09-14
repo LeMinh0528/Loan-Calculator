@@ -1,5 +1,7 @@
 package com.example.loanvip.presentation.theme
 
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Shapes
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -33,10 +35,19 @@ object RadiusSize {
 }
 
 object SizeApp{
+    val s0 = 0.dp
     val s1 = 1.dp
     val s4 = 4.dp
     val s12 = 12.dp
     val s16 = 16.dp
     val s24 = 24.dp
     val s48 = 48.dp
+}
+
+object ShapeApp {
+    val s4 = RoundedCornerShape(4.dp)
+    val s8 = RoundedCornerShape(8.dp)
+    val s12 = RoundedCornerShape(12.dp)
+    val s16 = RoundedCornerShape(16.dp)
+    val s24 = RoundedCornerShape(24.dp)
 }

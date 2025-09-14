@@ -1,7 +1,7 @@
 package com.example.loanvip.presentation.theme
 import androidx.compose.ui.graphics.Color
 
-object Colors {
+object ColorsApp {
     val PrimaryColor = Color(0xFFFF4747)
     val PrimaryVariantColor = Color(0xFFCA3D49)
     val AccentColor = Color(0xFFC62F79)

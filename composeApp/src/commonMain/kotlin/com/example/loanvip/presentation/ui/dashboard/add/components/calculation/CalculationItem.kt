@@ -1,4 +1,4 @@
-package com.example.loanvip.presentation.ui.dashboard.components.calculation
+package com.example.loanvip.presentation.ui.dashboard.add.components.calculation
 
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -11,8 +11,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.text.style.LineHeightStyle
-import androidx.compose.ui.unit.dp
 import com.example.loanvip.presentation.theme.PaddingApp
 import loanvip.composeapp.generated.resources.Res
 import loanvip.composeapp.generated.resources.calculation
